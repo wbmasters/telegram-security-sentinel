@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+security_data_pro/
+*.log
+.venv/
+venv/
