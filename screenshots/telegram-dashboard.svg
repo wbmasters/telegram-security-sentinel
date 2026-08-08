@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+
+<style>
+  .bg { fill: #0b1220; }
+  .phone { fill: #111827; stroke: #334155; stroke-width: 3; }
+  .top { fill: #172554; }
+  .title { font: 700 24px Arial, sans-serif; fill: #f8fafc; }
+  .small { font: 14px Arial, sans-serif; fill: #cbd5e1; }
+  .msg-user { fill: #2563eb; }
+  .msg-bot { fill: #1f2937; stroke: #475569; stroke-width: 1; }
+  .msg-alert { fill: #7f1d1d; stroke: #ef4444; stroke-width: 1; }
+  .text { font: 17px Arial, sans-serif; fill: #f8fafc; }
+  .muted { font: 14px Arial, sans-serif; fill: #94a3b8; }
+  .card { fill: #111827; stroke: #334155; stroke-width: 2; rx: 16; }
+  .green { fill: #22c55e; }
+  .yellow { fill: #f59e0b; }
+  .red { fill: #ef4444; }
+  .code { font: 15px 'Courier New', monospace; fill: #d1d5db; }
+</style>
+
+<rect class="bg" width="1200" height="760"/>
+
+<rect class="phone" x="330" y="35" width="540" height="690" rx="42"/>
+<rect class="top" x="330" y="35" width="540" height="82" rx="42"/>
+<circle class="green" cx="382" cy="77" r="15"/>
+<text class="title" x="415" y="84">Telegram Security Sentinel</text>
+<text class="small" x="415" y="106">online · authorized chat only</text>
+<rect class="msg-user" x="515" y="150" width="305" height="56" rx="18"/>
+<text class="text" x="537" y="184">/start</text>
+<rect class="msg-bot" x="380" y="230" width="420" height="108" rx="18"/>
+<text class="text" x="402" y="264">🛡️ Telegram Security Sentinel hazır.</text>
+<text class="text" x="402" y="290">Kamera + hareket + insan + ses alarmı</text>
+<text class="text" x="402" y="316">Komutlar: /status /arm /audio 35</text>
+<rect class="msg-user" x="540" y="376" width="280" height="56" rx="18"/>
+<text class="text" x="562" y="410">/status</text>
+<rect class="msg-bot" x="380" y="462" width="430" height="154" rx="18"/>
+<text class="text" x="402" y="496">📊 Durum</text>
+<text class="text" x="402" y="522">Alarm: AKTİF</text>
+<text class="text" x="402" y="548">Algılama: hybrid</text>
+<text class="text" x="402" y="574">Kamera: ONLINE</text>
+<text class="text" x="402" y="600">Ses alarmı: ON | eşik 0.035</text>
+<text class="muted" x="415" y="690">Portfolio demo screenshot · no real token or private chat data</text>
+
+</svg>

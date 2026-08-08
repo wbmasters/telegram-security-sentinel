@@ -92,6 +92,22 @@ Then send `/start` to the bot.
 
 When armed, if sound exceeds the threshold for a short sustained period, the agent records a WAV file for at least 35 seconds and sends it to Telegram. In `silent` mode it records but does not send Telegram alerts.
 
+## Screenshots
+
+> Demo screenshots use illustrative sample data only; no real Telegram token, private chat, camera image, or home audio is included.
+
+### Telegram dashboard
+
+![Telegram dashboard](screenshots/telegram-dashboard.svg)
+
+### Sound alert recording
+
+![Sound alert](screenshots/sound-alert.svg)
+
+### Architecture
+
+![Architecture](screenshots/architecture.svg)
+
 ## Project structure
 
 ```text

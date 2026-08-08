@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+
+<style>
+  .bg { fill: #0b1220; }
+  .phone { fill: #111827; stroke: #334155; stroke-width: 3; }
+  .top { fill: #172554; }
+  .title { font: 700 24px Arial, sans-serif; fill: #f8fafc; }
+  .small { font: 14px Arial, sans-serif; fill: #cbd5e1; }
+  .msg-user { fill: #2563eb; }
+  .msg-bot { fill: #1f2937; stroke: #475569; stroke-width: 1; }
+  .msg-alert { fill: #7f1d1d; stroke: #ef4444; stroke-width: 1; }
+  .text { font: 17px Arial, sans-serif; fill: #f8fafc; }
+  .muted { font: 14px Arial, sans-serif; fill: #94a3b8; }
+  .card { fill: #111827; stroke: #334155; stroke-width: 2; rx: 16; }
+  .green { fill: #22c55e; }
+  .yellow { fill: #f59e0b; }
+  .red { fill: #ef4444; }
+  .code { font: 15px 'Courier New', monospace; fill: #d1d5db; }
+</style>
+
+<rect class="bg" width="1200" height="760"/>
+
+<text class="title" x="58" y="66">Telegram Security Sentinel · Architecture</text>
+<text class="small" x="60" y="96">Single-file Python agent for camera + microphone security automation</text>
+<rect class="card" x="60" y="150" width="260" height="130"/>
+<text class="title" x="95" y="205">Telegram Bot</text>
+<text class="small" x="95" y="236">/arm /photo /video /audio</text>
+<rect class="card" x="470" y="120" width="260" height="130"/>
+<text class="title" x="520" y="175">Python Agent</text>
+<text class="small" x="505" y="206">Authorization + Commands</text>
+<rect class="card" x="880" y="150" width="260" height="130"/>
+<text class="title" x="930" y="205">Storage</text>
+<text class="small" x="910" y="236">SQLite + media folders</text>
+<rect class="card" x="250" y="420" width="260" height="130"/>
+<text class="title" x="315" y="475">Camera</text>
+<text class="small" x="295" y="506">OpenCV motion/person</text>
+<rect class="card" x="690" y="420" width="260" height="130"/>
+<text class="title" x="755" y="475">Microphone</text>
+<text class="small" x="735" y="506">Sound trigger + WAV</text>
+<path d="M320 215 C390 215 410 185 470 185" stroke="#38bdf8" stroke-width="5" fill="none"/>
+<path d="M730 185 C790 185 815 215 880 215" stroke="#38bdf8" stroke-width="5" fill="none"/>
+<path d="M560 250 C500 330 440 365 380 420" stroke="#22c55e" stroke-width="5" fill="none"/>
+<path d="M650 250 C710 330 760 365 820 420" stroke="#f59e0b" stroke-width="5" fill="none"/>
+<text class="code" x="90" y="640">Safety: authorized chat only · .env secrets · visible alerts · no stealth persistence</text>
+
+</svg>

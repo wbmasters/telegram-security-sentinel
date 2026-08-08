@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+
+<style>
+  .bg { fill: #0b1220; }
+  .phone { fill: #111827; stroke: #334155; stroke-width: 3; }
+  .top { fill: #172554; }
+  .title { font: 700 24px Arial, sans-serif; fill: #f8fafc; }
+  .small { font: 14px Arial, sans-serif; fill: #cbd5e1; }
+  .msg-user { fill: #2563eb; }
+  .msg-bot { fill: #1f2937; stroke: #475569; stroke-width: 1; }
+  .msg-alert { fill: #7f1d1d; stroke: #ef4444; stroke-width: 1; }
+  .text { font: 17px Arial, sans-serif; fill: #f8fafc; }
+  .muted { font: 14px Arial, sans-serif; fill: #94a3b8; }
+  .card { fill: #111827; stroke: #334155; stroke-width: 2; rx: 16; }
+  .green { fill: #22c55e; }
+  .yellow { fill: #f59e0b; }
+  .red { fill: #ef4444; }
+  .code { font: 15px 'Courier New', monospace; fill: #d1d5db; }
+</style>
+
+<rect class="bg" width="1200" height="760"/>
+
+<rect class="phone" x="330" y="35" width="540" height="690" rx="42"/>
+<rect class="top" x="330" y="35" width="540" height="82" rx="42"/>
+<circle class="red" cx="382" cy="77" r="15"/>
+<text class="title" x="415" y="84">Sound Alert</text>
+<text class="small" x="415" y="106">automatic 35+ second recording</text>
+<rect class="msg-alert" x="380" y="155" width="430" height="170" rx="18"/>
+<text class="text" x="402" y="189">🔊 Ses Alarmı</text>
+<text class="text" x="402" y="215">Kamera: Ana Kamera</text>
+<text class="text" x="402" y="241">Olay ID: 42</text>
+<text class="text" x="402" y="267">Ses seviyesi: 0.0712</text>
+<text class="text" x="402" y="293">Kayıt: 35 sn</text>
+<rect class="msg-bot" x="380" y="360" width="430" height="124" rx="18"/>
+<circle class="yellow" cx="430" cy="422" r="32"/>
+<text class="title" x="475" y="416">sound_alert_35s.wav</text>
+<text class="small" x="475" y="444">WAV audio recording sent to Telegram</text>
+<rect class="msg-user" x="540" y="530" width="270" height="56" rx="18"/>
+<text class="text" x="562" y="564">/audio_level</text>
+<rect class="msg-bot" x="380" y="620" width="430" height="56" rx="18"/>
+<text class="text" x="402" y="654">🎚️ Anlık ses seviyesi: 0.0184 | Eşik: 0.035</text>
+
+</svg>
